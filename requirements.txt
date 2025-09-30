@@ -1,0 +1,9 @@
+# Core
+numpy>=1.26
+pandas>=2.1
+
+# Visualization
+matplotlib>=3.8
+
+# Notebook
+jupyterlab>=4.2  # or: notebook>=7.1
